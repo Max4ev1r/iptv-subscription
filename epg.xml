@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv date="20261204231358 +0800"><channel id="CCTV1"><display-name lang="zh">CCTV-1</display-name></channel><channel id="CCTV2"><display-name lang="zh">CCTV-2</display-name></channel><channel id="CCTV3"><display-name lang="zh">CCTV-3</display-name></channel><channel id="CCTV4"><display-name lang="zh">CCTV-4</display-name></channel><channel id="CCTV5"><display-name lang="zh">CCTV-5</display-name></channel><channel id="CCTV5Plus"><display-name lang="zh">CCTV-5+</display-name></channel><channel id="CCTV6"><display-name lang="zh">CCTV-6</display-name></channel><channel id="CCTV7"><display-name lang="zh">CCTV-7</display-name></channel><channel id="CCTV8"><display-name lang="zh">CCTV-8</display-name></channel><channel id="CCTV9"><display-name lang="zh">CCTV-9</display-name></channel><channel id="CCTV10"><display-name lang="zh">CCTV-10</display-name></channel><channel id="CCTV11"><display-name lang="zh">CCTV-11</display-name></channel><channel id="CCTV12"><display-name lang="zh">CCTV-12</display-name></channel><channel id="CCTV13"><display-name lang="zh">CCTV-13</display-name></channel><channel id="CCTV14"><display-name lang="zh">CCTV-14</display-name></channel><channel id="CCTV15"><display-name lang="zh">CCTV-15</display-name></channel><channel id="CCTV16"><display-name lang="zh">CCTV-16</display-name></channel><channel id="CCTV17"><display-name lang="zh">CCTV-17</display-name></channel><channel id="BeijingTV"><display-name lang="zh">北京卫视</display-name></channel><channel id="DragonTV"><display-name lang="zh">东方卫视</display-name></channel><channel id="HunanTV"><display-name lang="zh">湖南卫视</display-name></channel><channel id="JiangsuTV"><display-name lang="zh">江苏卫视</display-name></channel><channel id="ZhejiangTV"><display-name lang="zh">浙江卫视</display-name></channel><channel id="AnhuiTV"><display-name lang="zh">安徽卫视</display-name></channel><channel id="ShandongTV"><display-name lang="zh">山东卫视</display-name></channel><channel id="HenanTV"><display-name lang="zh">河南卫视</display-name></channel><channel id="HebeiTV"><display-name lang="zh">河北卫视</display-name></channel><channel id="HubeiTV"><display-name lang="zh">湖北卫视</display-name></channel><channel id="GuangdongTV"><display-name lang="zh">广东卫视</display-name></channel><channel id="ShenzhenTV"><display-name lang="zh">深圳卫视</display-name></channel><channel id="SichuanTV"><display-name lang="zh">四川卫视</display-name></channel><channel id="ChongqingTV"><display-name lang="zh">重庆卫视</display-name></channel><channel id="LiaoningTV"><display-name lang="zh">辽宁卫视</display-name></channel><channel id="HeilongjiangTV"><display-name lang="zh">黑龙江卫视</display-name></channel><channel id="JiangxiTV"><display-name lang="zh">江西卫视</display-name></channel><channel id="TianjinTV"><display-name lang="zh">天津卫视</display-name></channel><channel id="SoutheastTV"><display-name lang="zh">东南卫视</display-name></channel><channel id="GuangxiTV"><display-name lang="zh">广西卫视</display-name></channel><programme channel="CCTV1" start="20261204223500 +0800" stop="20261205001000 +0800">
+<tv date="20261204233405 +0800"><channel id="CCTV1"><display-name lang="zh">CCTV-1</display-name></channel><channel id="CCTV2"><display-name lang="zh">CCTV-2</display-name></channel><channel id="CCTV3"><display-name lang="zh">CCTV-3</display-name></channel><channel id="CCTV4"><display-name lang="zh">CCTV-4</display-name></channel><channel id="CCTV5"><display-name lang="zh">CCTV-5</display-name></channel><channel id="CCTV5Plus"><display-name lang="zh">CCTV-5+</display-name></channel><channel id="CCTV6"><display-name lang="zh">CCTV-6</display-name></channel><channel id="CCTV7"><display-name lang="zh">CCTV-7</display-name></channel><channel id="CCTV8"><display-name lang="zh">CCTV-8</display-name></channel><channel id="CCTV9"><display-name lang="zh">CCTV-9</display-name></channel><channel id="CCTV10"><display-name lang="zh">CCTV-10</display-name></channel><channel id="CCTV11"><display-name lang="zh">CCTV-11</display-name></channel><channel id="CCTV12"><display-name lang="zh">CCTV-12</display-name></channel><channel id="CCTV13"><display-name lang="zh">CCTV-13</display-name></channel><channel id="CCTV14"><display-name lang="zh">CCTV-14</display-name></channel><channel id="CCTV15"><display-name lang="zh">CCTV-15</display-name></channel><channel id="CCTV16"><display-name lang="zh">CCTV-16</display-name></channel><channel id="CCTV17"><display-name lang="zh">CCTV-17</display-name></channel><channel id="BeijingTV"><display-name lang="zh">北京卫视</display-name></channel><channel id="DragonTV"><display-name lang="zh">东方卫视</display-name></channel><channel id="HunanTV"><display-name lang="zh">湖南卫视</display-name></channel><channel id="JiangsuTV"><display-name lang="zh">江苏卫视</display-name></channel><channel id="ZhejiangTV"><display-name lang="zh">浙江卫视</display-name></channel><channel id="AnhuiTV"><display-name lang="zh">安徽卫视</display-name></channel><channel id="ShandongTV"><display-name lang="zh">山东卫视</display-name></channel><channel id="HenanTV"><display-name lang="zh">河南卫视</display-name></channel><channel id="HebeiTV"><display-name lang="zh">河北卫视</display-name></channel><channel id="HubeiTV"><display-name lang="zh">湖北卫视</display-name></channel><channel id="GuangdongTV"><display-name lang="zh">广东卫视</display-name></channel><channel id="ShenzhenTV"><display-name lang="zh">深圳卫视</display-name></channel><channel id="SichuanTV"><display-name lang="zh">四川卫视</display-name></channel><channel id="ChongqingTV"><display-name lang="zh">重庆卫视</display-name></channel><channel id="LiaoningTV"><display-name lang="zh">辽宁卫视</display-name></channel><channel id="HeilongjiangTV"><display-name lang="zh">黑龙江卫视</display-name></channel><channel id="JiangxiTV"><display-name lang="zh">江西卫视</display-name></channel><channel id="TianjinTV"><display-name lang="zh">天津卫视</display-name></channel><channel id="SoutheastTV"><display-name lang="zh">东南卫视</display-name></channel><channel id="GuangxiTV"><display-name lang="zh">广西卫视</display-name></channel><programme channel="CCTV1" start="20261204223500 +0800" stop="20261205001000 +0800">
 		<title lang="zh">2026年度法治人物</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
@@ -277,14 +277,8 @@
 	<programme channel="CCTV7" start="20261204233500 +0800" stop="20261204235900 +0800">
 		<title lang="zh">军事纪实-2026-242</title>
 	</programme>
-	<programme channel="CCTV8" start="20261204222500 +0800" stop="20261204231500 +0800">
-		<title lang="zh">主角第7集</title>
-	</programme>
 	<programme channel="CCTV8" start="20261204231500 +0800" stop="20261204235900 +0800">
 		<title lang="zh">主角第8集</title>
-	</programme>
-	<programme channel="CCTV9" start="20261204230600 +0800" stop="20261204232700 +0800">
-		<title lang="zh">9视频2026-338</title>
 	</programme>
 	<programme channel="CCTV9" start="20261204232700 +0800" stop="20261204235900 +0800">
 		<title lang="zh">寰宇视野2026-342</title>
@@ -294,9 +288,6 @@
 	</programme>
 	<programme channel="CCTV10" start="20261204234200 +0800" stop="20261204235900 +0800">
 		<title lang="zh">剧说历史（第二季）-51</title>
-	</programme>
-	<programme channel="CCTV11" start="20261204223200 +0800" stop="20261204232300 +0800">
-		<title lang="zh">承欢记第34集</title>
 	</programme>
 	<programme channel="CCTV11" start="20261204232300 +0800" stop="20261204235900 +0800">
 		<title lang="zh">承欢记第35集</title>
@@ -316,17 +307,11 @@
 	<programme channel="CCTV14" start="20261204234200 +0800" stop="20261204235900 +0800">
 		<title lang="zh">大决战-37/49</title>
 	</programme>
-	<programme channel="CCTV15" start="20261204214100 +0800" stop="20261204232900 +0800">
-		<title lang="zh">CMG金秋歌会（甘肃平凉）-1</title>
-	</programme>
 	<programme channel="CCTV15" start="20261204232900 +0800" stop="20261204235900 +0800">
 		<title lang="zh">CCTV音乐厅-2026-190-“名家名团”中国歌剧舞剧院交响乐团专场-精编版</title>
 	</programme>
 	<programme channel="CCTV16" start="20261204225500 +0800" stop="20261204235900 +0800">
 		<title lang="zh">奥林匹克典藏-亚运篇 杭州亚运会 女子篮球决赛 中国队-日本队</title>
-	</programme>
-	<programme channel="CCTV17" start="20261204221000 +0800" stop="20261204233300 +0800">
-		<title lang="zh">田野欢歌-2026-28</title>
 	</programme>
 	<programme channel="CCTV17" start="20261204233300 +0800" stop="20261204235900 +0800">
 		<title lang="zh">田野欢歌-2025-67</title>
@@ -355,9 +340,6 @@
 	<programme channel="JiangsuTV" start="20261204230000 +0800" stop="20261204235900 +0800">
 		<title lang="zh">音乐缘计划3</title>
 	</programme>
-	<programme channel="ZhejiangTV" start="20261204230000 +0800" stop="20261204233300 +0800">
-		<title lang="zh">奔跑吧大湾区篇(261128 第1季第2期)04正片下</title>
-	</programme>
 	<programme channel="ZhejiangTV" start="20261204233300 +0800" stop="20261204233600 +0800">
 		<title lang="zh">串联4</title>
 	</programme>
@@ -382,17 +364,8 @@
 	<programme channel="ShandongTV" start="20261204231000 +0800" stop="20261204235900 +0800">
 		<title lang="zh">精英剧场</title>
 	</programme>
-	<programme channel="HenanTV" start="20261204225900 +0800" stop="20261204231900 +0800">
-		<title lang="zh">探索发现</title>
-	</programme>
 	<programme channel="HenanTV" start="20261204231900 +0800" stop="20261204235900 +0800">
 		<title lang="zh">万象剧场铁道游击队</title>
-	</programme>
-	<programme channel="HebeiTV" start="20261204230200 +0800" stop="20261204233000 +0800">
-		<title lang="zh">季风TV微剧场</title>
-	</programme>
-	<programme channel="HebeiTV" start="20261204230200 +0800" stop="20261204233000 +0800">
-		<title lang="zh">季风TV微剧场</title>
 	</programme>
 	<programme channel="HebeiTV" start="20261204233000 +0800" stop="20261204235800 +0800">
 		<title lang="zh">你好京津冀</title>
@@ -402,18 +375,6 @@
 	</programme>
 	<programme channel="HebeiTV" start="20261204235800 +0800" stop="20261204235900 +0800">
 		<title lang="zh">城市烟火(5)</title>
-	</programme>
-	<programme channel="HubeiTV" start="20261204230000 +0800" stop="20261204233000 +0800">
-		<title lang="zh">重播:長江新聞號</title>
-	</programme>
-	<programme channel="HubeiTV" start="20261204230000 +0800" stop="20261204233000 +0800">
-		<title lang="zh">重播:長江新聞號</title>
-	</programme>
-	<programme channel="HubeiTV" start="20261204233000 +0800" stop="20261204233300 +0800">
-		<title lang="zh">生死连</title>
-	</programme>
-	<programme channel="HubeiTV" start="20261204233000 +0800" stop="20261204233300 +0800">
-		<title lang="zh">生死连</title>
 	</programme>
 	<programme channel="HubeiTV" start="20261204233300 +0800" stop="20261204235900 +0800">
 		<title lang="zh">大揭秘</title>
@@ -441,18 +402,6 @@
 	</programme>
 	<programme channel="SichuanTV" start="20261204235100 +0800" stop="20261204235900 +0800">
 		<title lang="zh">秋蝉(5)</title>
-	</programme>
-	<programme channel="ChongqingTV" start="20261204223800 +0800" stop="20261204232000 +0800">
-		<title lang="zh">五号特工组之偷天换月(29)</title>
-	</programme>
-	<programme channel="ChongqingTV" start="20261204223800 +0800" stop="20261204232000 +0800">
-		<title lang="zh">五号特工组之偷天换月(29)</title>
-	</programme>
-	<programme channel="ChongqingTV" start="20261204232000 +0800" stop="20261204232900 +0800">
-		<title lang="zh">风景区气象服务</title>
-	</programme>
-	<programme channel="ChongqingTV" start="20261204232000 +0800" stop="20261204232900 +0800">
-		<title lang="zh">风景区气象服务</title>
 	</programme>
 	<programme channel="ChongqingTV" start="20261204232900 +0800" stop="20261204235900 +0800">
 		<title lang="zh">五号特工组之偷天换月(30)</title>
@@ -484,18 +433,6 @@
 	<programme channel="JiangxiTV" start="20261204235400 +0800" stop="20261204235900 +0800">
 		<title lang="zh">锻刀之绝地重生(27)</title>
 	</programme>
-	<programme channel="TianjinTV" start="20261204223500 +0800" stop="20261204231500 +0800">
-		<title lang="zh">雪迷宫(7)</title>
-	</programme>
-	<programme channel="TianjinTV" start="20261204223500 +0800" stop="20261204231500 +0800">
-		<title lang="zh">雪迷宫(7)</title>
-	</programme>
-	<programme channel="TianjinTV" start="20261204231500 +0800" stop="20261204232000 +0800">
-		<title lang="zh">天气预报</title>
-	</programme>
-	<programme channel="TianjinTV" start="20261204231500 +0800" stop="20261204232000 +0800">
-		<title lang="zh">天气预报</title>
-	</programme>
 	<programme channel="TianjinTV" start="20261204232000 +0800" stop="20261204235900 +0800">
 		<title lang="zh">黄大妮(33)</title>
 	</programme>
@@ -504,9 +441,6 @@
 	</programme>
 	<programme channel="SoutheastTV" start="20261204235000 +0800" stop="20261204235900 +0800">
 		<title lang="zh">夜间剧场</title>
-	</programme>
-	<programme channel="GuangxiTV" start="20261204223000 +0800" stop="20261204233000 +0800">
-		<title lang="zh">经典剧场40集：神枪(19)</title>
 	</programme>
 	<programme channel="GuangxiTV" start="20261204233000 +0800" stop="20261204235900 +0800">
 		<title lang="zh">经典剧场40集：神枪(20)</title>
