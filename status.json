@@ -3438,72 +3438,6 @@
       "quality_candidates_tested": 5,
       "playable_candidates": 4,
       "primary": {
-        "source_id": "935a8dfb83fe5525",
-        "provider": "hlsal-ldvt.qing.mgtv.com",
-        "origin": "fresh",
-        "quality_score": {
-          "eligible": true,
-          "total": 96.5,
-          "components": {
-            "history_stability": 14.5,
-            "current_segment_reliability": 30.0,
-            "throughput_headroom": 25.0,
-            "startup": 20.0,
-            "video_quality": 7.0,
-            "recent_failure_penalty": -0.0,
-            "audio_codec_penalty": 0.0,
-            "overseas_relay_penalty": 0.0
-          },
-          "reasons": [
-            "current playback gate passed",
-            "segments=3/3",
-            "history=28/28",
-            "headroom=11.652",
-            "startup_ms=149"
-          ],
-          "adjusted_availability": 0.967
-        },
-        "decision_reason": "PRIMARY: QUALITY_SCORE 96.50; current playback gate passed; segments=3/3; history=28/28; headroom=11.652; startup_ms=149",
-        "playback_risk_reasons": [],
-        "metrics": {
-          "manifest_latency_ms": 113,
-          "startup_time_ms": 149,
-          "segment_attempts": 3,
-          "segment_successes": 3,
-          "segment_success_rate": 1.0,
-          "segment_download_time_ms": [
-            506,
-            838,
-            201
-          ],
-          "median_segment_download_time_ms": 506,
-          "effective_throughput_mbps": 5.891,
-          "stream_bitrate_mbps": 0.506,
-          "throughput_headroom": 11.652,
-          "resolution": "1920x1080",
-          "fps": 25.0,
-          "video_codec": "hevc",
-          "audio_codec": "aac",
-          "consecutive_segment_failures": 0,
-          "legacy_latency_ms": 49,
-          "video_evidence": "downloaded_media_sample"
-        },
-        "history": {
-          "sample_count": 28,
-          "success_count": 28,
-          "failure_count": 0,
-          "availability_recent": 1.0,
-          "availability_24h": 1.0,
-          "recent_failures": 0,
-          "median_startup_ms": 122.0,
-          "median_throughput_mbps": 19.361,
-          "median_headroom": 30.266,
-          "consecutive_failures": 0,
-          "last_success": "2026-12-31T18:25:14+08:00",
-          "last_failure": null
-        }
-      },
-      "backup_1": {
         "source_id": "70745252cd576a5f",
         "provider": "shangyan-livod-cdn.cmsrict.com",
         "origin": "fresh",
@@ -3564,6 +3498,72 @@
           "median_startup_ms": 194.0,
           "median_throughput_mbps": 7.875,
           "median_headroom": 2.374,
+          "consecutive_failures": 0,
+          "last_success": "2026-12-31T18:25:14+08:00",
+          "last_failure": null
+        }
+      },
+      "backup_1": {
+        "source_id": "935a8dfb83fe5525",
+        "provider": "hlsal-ldvt.qing.mgtv.com",
+        "origin": "fresh",
+        "quality_score": {
+          "eligible": true,
+          "total": 96.5,
+          "components": {
+            "history_stability": 14.5,
+            "current_segment_reliability": 30.0,
+            "throughput_headroom": 25.0,
+            "startup": 20.0,
+            "video_quality": 7.0,
+            "recent_failure_penalty": -0.0,
+            "audio_codec_penalty": 0.0,
+            "overseas_relay_penalty": 0.0
+          },
+          "reasons": [
+            "current playback gate passed",
+            "segments=3/3",
+            "history=28/28",
+            "headroom=11.652",
+            "startup_ms=149"
+          ],
+          "adjusted_availability": 0.967
+        },
+        "decision_reason": "PRIMARY: QUALITY_SCORE 96.50; current playback gate passed; segments=3/3; history=28/28; headroom=11.652; startup_ms=149",
+        "playback_risk_reasons": [],
+        "metrics": {
+          "manifest_latency_ms": 113,
+          "startup_time_ms": 149,
+          "segment_attempts": 3,
+          "segment_successes": 3,
+          "segment_success_rate": 1.0,
+          "segment_download_time_ms": [
+            506,
+            838,
+            201
+          ],
+          "median_segment_download_time_ms": 506,
+          "effective_throughput_mbps": 5.891,
+          "stream_bitrate_mbps": 0.506,
+          "throughput_headroom": 11.652,
+          "resolution": "1920x1080",
+          "fps": 25.0,
+          "video_codec": "hevc",
+          "audio_codec": "aac",
+          "consecutive_segment_failures": 0,
+          "legacy_latency_ms": 49,
+          "video_evidence": "downloaded_media_sample"
+        },
+        "history": {
+          "sample_count": 28,
+          "success_count": 28,
+          "failure_count": 0,
+          "availability_recent": 1.0,
+          "availability_24h": 1.0,
+          "recent_failures": 0,
+          "median_startup_ms": 122.0,
+          "median_throughput_mbps": 19.361,
+          "median_headroom": 30.266,
           "consecutive_failures": 0,
           "last_success": "2026-12-31T18:25:14+08:00",
           "last_failure": null
